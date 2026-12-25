@@ -48,6 +48,11 @@
 
 ---
 
+## ✨ 高清重排真题与解析（双卷配套 v2.1）
+
+本课程对应的高清重排试卷（含偶数页无剧透**试题打印版**与 `11pt` 原卷直排**参考答案与详细解析**）已统一收录于：
+- [大一总仓 · 电路理论/高清重排与详解（5 套，10 份 PDF）](https://github.com/AIAADC/Resources-for-freshman-in-AIA/tree/main/%E7%94%B5%E8%B7%AF%E7%90%86%E8%AE%BA/%E9%AB%98%E6%B8%85%E9%87%8D%E6%8E%92%E4%B8%8E%E8%AF%A6%E8%A7%A3)
+
 ## 致谢与维护贡献者
 
 - **GitHub 维护贡献者**：`@HUSTwenAIA`、`@WenNinghan`。
